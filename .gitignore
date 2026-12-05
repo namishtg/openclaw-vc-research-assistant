@@ -1,0 +1,11 @@
+.env
+*.env
+*credentials*
+*secret*
+*token*
+.openclaw/
+memory/
+node_modules/
+__pycache__/
+*.pem
+*.key
